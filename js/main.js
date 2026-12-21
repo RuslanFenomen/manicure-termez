@@ -1,5 +1,5 @@
 // ===== Заполните свои данные =====
-const TG = "username";   // ник в Telegram без @
+const TG = "zari1824";   // ник в Telegram без @
 const IG = "";           // ник в Instagram (необязательно)
 const PHONE = "";        // например +998901234567 (необязательно)
 
