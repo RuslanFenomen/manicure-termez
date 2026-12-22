@@ -689,7 +689,7 @@ footer {
   .hero-art { margin: 0; width: 380px; }
   .hero-txt { text-align: left; }
   .btns { flex-direction: row; }
-  h1 { font-size: clamp(70px, 8vw, 110px); }
+  h1 { font-size: clamp(70px, 8vw, 100px); }
   .swiper-slide { width: 300px; }
   .nav { display: block; }
   .why { grid-template-columns: repeat(4, 1fr); }
